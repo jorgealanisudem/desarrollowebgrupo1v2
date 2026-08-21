@@ -1,2 +1,2 @@
 esto es un archivo
-este es el conflicto
+la linea del conflicto
